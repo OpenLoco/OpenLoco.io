@@ -6,7 +6,8 @@ permalink: /about/
 
 OpenLoco is an open source reimplementation of *Chris Sawyer's Locomotion*, the spiritual successor to Transport Tycoon.
 The OpenLoco project started in early 2018 by the same group of people behind [OpenRCT2](https://openrct2.io).
-In December 2025 the project reached a major milestone with *Locomotion* being completely reimplemented in C++. This means that
+In [December 2025](https://openloco.io/news/2025/12/openloco-v25.12.html),
+the project reached a major milestone with *Locomotion* being completely reimplemented in C++. This means that
 the game can now be compiled for different architectures (e.g. 64-bit Intel or ARM) as well as different platforms
 (e.g. [Windows, Linux, macOS](https://openloco.io/download/)).
 
